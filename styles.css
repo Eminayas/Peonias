@@ -1,0 +1,26 @@
+body {
+    margin: 0;
+    overflow: hidden;
+    background-color: #e5e5e5;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Fuente más estética */
+}
+
+#ramo-3d {
+    display: block;
+    width: 100vw;
+    height: 100vh;
+}
+
+/* NUEVO: Estilos para el mensaje de cumpleaños */
+#mensaje-cumpleanos {
+    position: absolute; /* Para superponerse sobre el canvas */
+    top: 5%; /* Ajusta la posición vertical */
+    width: 100%;
+    text-align: center;
+    color: #ff0000; /* Un color de texto oscuro pero suave */
+    font-size: 2.5em; /* Tamaño grande */
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2); /* Sombra para que resalte */
+    pointer-events: none; /* Permite interactuar con el 3D por debajo del texto */
+    z-index: 10; /* Asegura que esté encima del canvas */
+}
